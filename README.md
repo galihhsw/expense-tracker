@@ -1,54 +1,41 @@
-# Expense Tracker App — Starter Project
+# SanguBase
 
-Selamat datang di *starter project* submission kelas **Front-End Web Pemula**! 🎉
+SanguBase is a modern, responsive, and intuitive web-based expense tracker application. Designed with a sleek user interface, it helps you manage your personal finances by easily recording your daily income and expenses. The application dynamically calculates your current balance and provides powerful filtering tools so you can keep a close eye on your financial health.
 
-Proyek ini sudah dilengkapi dengan tampilan HTML dan CSS yang siap pakai. Tugas Anda adalah melengkapi logika JavaScript-nya di berkas `main.js` agar aplikasi berfungsi sepenuhnya.
+## Key Features
 
----
+- **Transaction Management**: Easily add, edit, and delete income or expense records.
+- **Dynamic Dashboard**: Automatically calculates and displays your Current Balance, Total Income, and Total Expense.
+- **Advanced Filtering**: Filter your transactions by specific text keywords or by a specific month (e.g., July 2026). The dashboard dynamically updates its totals based on your active filters.
+- **Custom Validations**: Elegant custom UI modals replace standard browser pop-ups for critical actions like deleting transactions or changing transaction types.
+- **Dark & Light Mode**: Built-in support for theme toggling to suit your visual preferences.
+- **Persistent Storage**: All transaction data is securely saved in your browser's Local Storage, meaning your data remains intact even after refreshing the page.
 
-## Struktur Berkas
+## Technologies Used
 
-```
-expense-tracker-starter-project/
-├── index.html   ← Struktur halaman (jangan diubah, kecuali bagian greeting)
-├── style.css    ← Tampilan visual (bebas dimodifikasi untuk portofolio)
-├── main.js      ← Tempat Anda menulis seluruh logika JavaScript
-└── README.md    ← Panduan ini
-```
+- **HTML5**: For semantic and accessible structure.
+- **CSS3 (Vanilla)**: For advanced styling, CSS Variables (Custom Properties), Grid/Flexbox layouts, and smooth animations without relying on heavy external frameworks.
+- **JavaScript (Vanilla)**: For robust DOM manipulation, event handling, and data filtering logic.
+- **FontAwesome & Iconify**: For scalable and beautiful icons.
 
----
+## Local Installation
 
-## Cara Menjalankan Proyek
+This project is a static front-end application, which means there is no complex backend or build process required to run it locally.
 
-Proyek ini adalah HTML statis, sehingga tidak memerlukan instalasi apapun.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/galihhsw/expense-tracker.git
+   ```
 
-**Opsi 1 (Disarankan):** Gunakan ekstensi **Live Server** di VS Code.
-1. Klik kanan pada `index.html`
-2. Pilih **"Open with Live Server"**
-3. Browser akan terbuka otomatis di `http://127.0.0.1:5500`
+2. **Navigate to the project directory:**
+   ```bash
+   cd expense-tracker
+   ```
 
-**Opsi 2:** Buka langsung berkas `index.html` di browser (klik dua kali dari File Explorer).
-
----
-
-## Mulai dari Mana?
-
-1. **Buka `index.html`**, temukan komentar `TODO` di bagian atas dan ganti teks `Siswa Front-End` dengan nama lengkap serta username Dicoding Anda.
-2. **Buka `main.js`**, baca semua komentar `TODO` dari atas ke bawah. Setiap TODO menunjukkan satu bagian logika yang perlu Anda tulis.
-3. Mulai dari TODO berlabel `[Basic]`, kemudian lanjut ke `[Skilled]` dan `[Advanced]` sesuai target nilai Anda.
-
----
-
-## Catatan Penting
-
-- **Atribut `data-testid`** pada elemen-elemen di `index.html` digunakan oleh sistem penilaian untuk memverifikasi struktur aplikasi Anda. Pastikan nilai atribut ini tidak berubah saat Anda membuat elemen kartu transaksi via JavaScript.
-- **Atribut `id`** seperti `incomeList`, `expenseList`, dan `transactionForm` juga digunakan oleh JavaScript. Pastikan nilainya tidak berubah.
-- Anda **bebas mengubah** warna, font, layout, dan styling di `style.css` untuk membuat tampilan yang unik dan personal.
-
----
-
-## Cara Mengumpulkan
-
-1. Pastikan semua fitur sudah berjalan dengan baik di browser.
-2. Kompres seluruh folder proyek menjadi satu berkas **ZIP**.
-3. Unggah berkas ZIP tersebut ke halaman submission di platform Dicoding.
+3. **Run the application:**
+   You can simply open the `index.html` file in any modern web browser. 
+   
+   *Alternatively, if you are using VS Code, it is highly recommended to use the **Live Server** extension:*
+   - Right-click on `index.html`.
+   - Select **"Open with Live Server"**.
+   - Your browser will automatically open at `http://127.0.0.1:5500`.
