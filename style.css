@@ -829,10 +829,6 @@ input[type="number"].tracker-form__input::-webkit-outer-spin-button:hover {
     grid-column: span 2;
     margin-top: 0;
   }
-
-  .tracker-history__grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* =========================================================
@@ -851,10 +847,6 @@ input[type="number"].tracker-form__input::-webkit-outer-spin-button:hover {
   .tracker-summary {
     grid-template-columns: 1fr;
     gap: 1rem;
-  }
-
-  .tracker-summary__stats-container {
-    grid-template-columns: 1fr;
   }
 
   .tracker-summary__balance,
@@ -889,7 +881,6 @@ input[type="number"].tracker-form__input::-webkit-outer-spin-button:hover {
   }
 
   .tracker-history__grid {
-    grid-template-columns: 1fr;
     gap: 1rem;
   }
 }
@@ -1039,6 +1030,17 @@ input[type="number"].tracker-form__input::-webkit-outer-spin-button:hover {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
   }
 }
 

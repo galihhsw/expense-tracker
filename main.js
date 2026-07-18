@@ -61,6 +61,64 @@ if (themeToggle) {
   });
 }
 
+// Profile Logic
+const NAME_KEY = 'EXPENSE_TRACKER_NAME';
+const profileBtn = document.getElementById('profileBtn');
+const profileNotification = document.getElementById('profileNotification');
+const profileTooltip = document.getElementById('profileTooltip');
+const profileModal = document.getElementById('profileModal');
+const editProfileForm = document.getElementById('editProfileForm');
+const profileNameInput = document.getElementById('profileNameInput');
+const cancelProfileBtn = document.getElementById('cancelProfileBtn');
+const greetingNameDisplay = document.querySelector('.tracker-header__greeting-name');
+
+function initProfile() {
+  const savedName = localStorage.getItem(NAME_KEY);
+  if (savedName) {
+    if (greetingNameDisplay) greetingNameDisplay.textContent = savedName;
+    if (profileNotification) profileNotification.style.display = 'none';
+    if (profileTooltip) profileTooltip.style.display = 'none';
+  } else {
+    if (greetingNameDisplay) greetingNameDisplay.textContent = 'User';
+    if (profileNotification) profileNotification.style.display = 'block';
+    if (profileTooltip) {
+      profileTooltip.style.display = 'block';
+      profileTooltip.style.animation = 'bounce 2s infinite';
+    }
+  }
+}
+
+if (profileBtn) {
+  profileBtn.addEventListener('click', () => {
+    const savedName = localStorage.getItem(NAME_KEY);
+    profileNameInput.value = savedName || '';
+    profileModal.classList.add('show');
+    if (profileTooltip) profileTooltip.style.display = 'none';
+  });
+}
+
+if (cancelProfileBtn) {
+  cancelProfileBtn.addEventListener('click', () => {
+    profileModal.classList.remove('show');
+    initProfile();
+  });
+}
+
+if (editProfileForm) {
+  editProfileForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const newName = profileNameInput.value.trim();
+    if (newName) {
+      localStorage.setItem(NAME_KEY, newName);
+      initProfile();
+      profileModal.classList.remove('show');
+      showToast('Profile updated successfully!', 'success');
+    } else {
+      showToast('Name cannot be empty!', 'error');
+    }
+  });
+}
+
 
 /**
  * TODO [Basic]:
@@ -557,5 +615,6 @@ if (exportBtn) {
 // Load data saat halaman pertama kali dibuka
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initProfile();
   loadData();
 });

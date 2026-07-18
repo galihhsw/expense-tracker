@@ -40,6 +40,15 @@
             </svg>
           </div>
         </label>
+        <div class="tracker-header__avatar" id="profileBtn" style="cursor: pointer; position: relative; margin-left: 0.5rem;">
+          <i class="fa-solid fa-user"></i>
+          <div id="profileNotification" style="display: none; position: absolute; top: -2px; right: -2px; width: 12px; height: 12px; background-color: var(--color-expense); border-radius: 50%; border: 2px solid var(--bg-card);"></div>
+          <!-- Popup Notifikasi -->
+          <div id="profileTooltip" style="display: none; position: absolute; top: 130%; right: 0; background: var(--color-primary); color: white; padding: 0.5rem 0.75rem; border-radius: 8px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; box-shadow: 0 4px 12px rgba(249, 115, 22, 0.4); z-index: 10;">
+            Set your name here! <i class="fa-solid fa-arrow-up" style="margin-left: 0.25rem;"></i>
+            <div style="position: absolute; top: -4px; right: 16px; width: 10px; height: 10px; background: var(--color-primary); transform: rotate(45deg);"></div>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -208,6 +217,26 @@
         <button id="confirmModalCancel" class="tracker-form__btn-cancel">Cancel</button>
         <button id="confirmModalConfirm" class="tracker-form__submit">Proceed</button>
       </div>
+    </div>
+  </div>
+
+  <!-- Profile Modal -->
+  <div id="profileModal" class="modal">
+    <div class="modal-content">
+      <h2 class="tracker-form-section__heading" style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
+        Edit Profile <i class="fa-solid fa-pencil" style="font-size: 0.9em; color: var(--color-primary);"></i>
+      </h2>
+      <form id="editProfileForm" class="tracker-form">
+        <div class="tracker-form__field">
+          <label class="tracker-form__label" for="profileNameInput">Your Name</label>
+          <input type="text" id="profileNameInput" class="tracker-form__input" placeholder="Enter your name" required>
+        </div>
+        <div style="display: flex; gap: 1rem; margin-top: 0.5rem;">
+          <button type="button" id="cancelProfileBtn" class="tracker-form__submit"
+            style="background: var(--bg-card); color: var(--text-dark); border: 1px solid var(--border-light);">Cancel</button>
+          <button type="submit" id="saveProfileBtn" class="tracker-form__submit">Save</button>
+        </div>
+      </form>
     </div>
   </div>
 
